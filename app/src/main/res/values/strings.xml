@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">PavlovMI_03_02</string>
+    <string name="Title">Конвертер единиц\nинформации</string>
+    <string name="InpLogin">Введите логин</string>
+    <string name="Password">Введите пароль</string>
+    <string name="Start">Начать</string>
+    <string name="Title2">Выбор единиц\nинформации</string>
+    <string name="InptC">Введите число</string>
+    <string name="iz">Из</string>
+    <string name="in">В</string>
+    <string name="Result">Результат</string>
+    <string name="Res2">Вычислить</string>
+    <string name="Reg">Регистрация</string>
+    <string name="Title3">Конвертер единиц\nинформации</string>
+</resources>
